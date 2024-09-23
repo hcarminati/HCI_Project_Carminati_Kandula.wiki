@@ -1,5 +1,4 @@
 # Preliminary Proposal 
-By Sree and Heather ! 💥
 
 ## Problem 
 Students at Northeastern have pressure put on them when transitioning into their chosen professional careers and many struggle with navigating and even knowing where to start when navigating their career paths. This can lead to feelings of loneliness when they are unable to find the right guidance on how to get started. By providing students with a centralized platform that they can go on to build their networks and get their questions answered, a sense of belonging is built among students who might feel isolated from traditional networking opportunities. 
