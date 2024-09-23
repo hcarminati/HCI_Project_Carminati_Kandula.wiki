@@ -1,6 +1,8 @@
 # Sidebar
 
 [Home](./home)
+[Slack](https://app.slack.com/client/T07NZRDLQQ1/C07P9URMR6C?ssb_vid=.29aefc3747076a66dced2197c0a7ca3c)
+[Figma](https://www.figma.com/design/0owZzEYw2ALT8kZTiRJbmb/HCI-Project?node-id=0-1&t=RQOPvYk9XbT724TF-1)
 
 ## Assignments
 - [T1: Team Preliminary Proposal](./T1:-Team-Preliminary-Proposal)
