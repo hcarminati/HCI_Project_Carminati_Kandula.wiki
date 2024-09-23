@@ -22,4 +22,3 @@ Welcome to our project's wiki! Here, you will find all the resources, documentat
 
 Thank you for visiting our wiki! We hope you find the information helpful and engaging as we work together to build a better mentorship experience for students.
 
----
