@@ -7,6 +7,7 @@
 
 ## Assignments
 - [T1: Team Preliminary Proposal](./T1:-Team-Preliminary-Proposal)
+- [T1 (Part 2): Project Proposal and Pitch](./T1-(Part-2):-Project-Proposal-and-Pitch)
 
 
 ## Design
