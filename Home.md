@@ -1,4 +1,4 @@
-# Welcome to the Gamified Mentorship App Wiki!
+# Welcome to SkillSphere: A Collaborative Learning Hub for Students!
 
 Welcome to our project's wiki! Here, you will find all the resources, documentation, and information related to the development of our gamified mentorship app. The app is designed to help students navigate their career paths, build networks, and engage with mentors through an interactive, game-like experience.
 
